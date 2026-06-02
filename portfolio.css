@@ -1,0 +1,52 @@
+html,
+body {
+    padding: 0px;
+    margin: 0px;
+    background-color: black;
+    width: 1280;
+    height: 700;
+    angle: 0 deg;
+    opacity: 1;
+
+}
+
+.header {
+    background-color: #1B1B1B;
+    width: 1110;
+    height: 70;
+    left: 85px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    angle: 0 deg;
+    opacity: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    allign-items: center;
+    width: 717;
+    height: 18;
+    top: 24px;
+    left: 180px;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 70px;
+    margin-right: 100px;
+    margin-left: 100px
+}
+
+.home,
+.case,
+.testimonials,
+.recent,
+.get {
+    color: aliceblue;
+}
+
+.text {
+    width: 492;
+    height: 154;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 10px;
+
+}
