@@ -50,3 +50,56 @@ body {
     gap: 10px;
 
 }
+
+.t {
+    width: 426;
+    height: 72;
+    angle: 0 deg;
+    opacity: 1;
+
+}
+
+.tt {
+    width: 492;
+    height: 72;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 10px;
+    width: 492;
+    height: 72;
+    angle: 0 deg;
+    opacity: 1;
+    background: #9C9C9C;
+    font-family: IBM Plex Mono;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 1%;
+
+}
+
+.images {
+    width: 416;
+    height: 623;
+    top: -110px;
+    left: -33px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 999px;
+    margin-left: 50%;
+
+}
+
+.imagess {
+    width: 920;
+    height: 60;
+    top: 595px;
+    left: 180px;
+    angle: 0 deg;
+    opacity: 1;
+    justify-content: center;
+    align-items: center;
+
+}
