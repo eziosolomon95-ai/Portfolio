@@ -1,0 +1,53 @@
+html,
+body {
+    margin: 0px;
+    padding: 0px;
+    flex: 1;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+header {
+    padding-top: 20px;
+    padding-inline: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+nav {
+    width: auto;
+    height: 70px;
+    background-color: green;
+}
+
+.hero {
+    height: 80vh;
+    display: flex;
+    gap: 20px;
+}
+
+.text {
+    flex: 1;
+    background: palevioletred;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    flex: 1;
+    background: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    width: auto;
+    height: 70px;
+    background-color: chocolate;
+}
